@@ -1,0 +1,4 @@
+# REDRAGON M808-RGB / M998-RGB (Holtek 04d9:fc5f) — доступ к hidraw и USB.
+# Группа plugdev + uaccess (ACL для активного пользователя).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="04d9", ATTRS{idProduct}=="fc5f", GROUP="plugdev", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="04d9", ATTR{idProduct}=="fc5f", GROUP="plugdev", MODE="0660", TAG+="uaccess"
